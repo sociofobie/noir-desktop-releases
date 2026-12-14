@@ -1,5 +1,7 @@
-# Нуар для Windows
+# Before Noir для Windows
 
-[Скачать последнюю версию](https://github.com/sociofobie/noir-desktop-releases/releases/latest)
+[Скачать Before Noir с сайта](https://beforenoir.com/downloads/Before-Noir-Setup.exe)
 
-Выберите `setup.exe` для установки или распакуйте `portable.zip` в отдельную папку. Начиная с версии 0.1.2 Нуар проверяет обновления при запуске. Нажмите «Обновить», чтобы скачать новую версию и перезапустить плеер. Коллекция и настройки сохраняются.
+Если у вас установлен Нуар 0.1.9, откройте настройки, нажмите **Проверить обновления**, затем **Обновить**. Переходный выпуск 0.1.10 установит и откроет Before Noir. Старая папка с музыкой и плейлистами сохранится.
+
+[Переходный выпуск и инструкции по импорту](https://github.com/sociofobie/noir-desktop-releases/releases/tag/v0.1.10) · [Прежний Нуар 0.1.9, включая portable](https://github.com/sociofobie/noir-desktop-releases/releases/tag/v0.1.9)
